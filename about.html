@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow | من نحن</title>
+    <!-- CSS code -->
+    <style>
+        
+
+        :root {
+            --primary-color: #bfa14c;
+            --secondary-color: #f0c57c;
+            --background-color: #1a1a1a; 
+            --card-color: #2c2c2c;
+            --text-color: #ffffff;
+            --light-text-color: #d4d4d4; 
+            --border-color: #444444;
+            --primary-color-rgb: 191, 161, 76; 
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            direction: rtl; 
+            text-align: right;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+/*start of the navbar*/
+        .navbar {
+            background-color: var(--card-color);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+            padding: 10px 0;
+            margin-bottom: 30px;
+        }
+
+        .navbar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-color);
+            margin-right: 20px;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .nav-links a:hover {
+            background-color: var(--primary-color);
+            color: var(--text-color);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.2s, box-shadow 0.2s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: #1a1a1a;
+        }
+
+        .card {
+            background-color: var(--card-color);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+            margin-bottom: 20px;
+        }
+        
+        ol li, ul li {
+            color: var(--light-text-color);
+            margin-bottom: 10px;
+        }
+        ol strong, ul strong {
+            color: var(--secondary-color);
+        }
+        
+        .footer {
+            background-color: #0d0d0d;
+            color: var(--card-color);
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .footer p {
+            margin: 5px 0;
+        }
+        
+        #current-datetime {
+            font-size: 0.9rem;
+            font-style: italic;
+            color: #6b6b6b;
+            display: block;
+            margin-top: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links a {
+                margin-right: 10px;
+                padding: 5px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+  
+    <header class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">StudyFlow</a>
+            <nav class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="dashboard.html">لوحة المذاكرة</a>
+                <a href="notes.html">إدارة الملاحظات</a>
+                <a href="about.html">من نحن</a>
+                <a href="contact.html">اتصل بنا</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="card">
+            <h2>قصتنا ورؤيتنا</h2>
+            <p style="color: var(--light-text-color);">تأسس **StudyFlow** على يد مجموعة من الطلاب الذين عانوا من التشتت وضياع الوقت بين الملاحظات الورقية والمهام المتضاربة. كانت رؤيتنا بسيطة: بناء أداة تساعد الطلاب والمحترفين على استعادة السيطرة على وقتهم ومذاكرتهم.</p>
+
+            <h3>مشكلتنا وحلنا</h3>
+            <p style="color: var(--light-text-color);">المشكلة الأساسية هي أن الكم الهائل من المعلومات يجعل من الصعب تحديد **ما يجب التركيز عليه أولاً**. لذلك، اعتمدنا على حلين مثبتين عالميًا لزيادة الإنتاجية:</p>
+            
+            <ol>
+                <li><strong>مصفوفة آيزنهاور:</strong> لفلترة المهام وتحديد الأولوية الحقيقية (الهام مقابل العاجل).</li>
+                <li><strong>تقنية بومودورو:</strong> لتعزيز التركيز العميق من خلال جلسات عمل قصيرة ومكثفة تفصلها فترات راحة سريعة.</li>
+            </ol>
+            
+            <h3>روابط خارجية مفيدة</h3>
+            <ul>
+                <li><a href="https://en.wikipedia.org/wiki/Eisenhower_Matrix" target="_blank" style="color: var(--secondary-color);">تعرف أكثر على مصفوفة آيزنهاور (رابط خارجي)</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Pomodoro_Technique" target="_blank" style="color: var(--secondary-color);">اكتشف تقنية بومودورو وكيف تعمل (رابط خارجي)</a></li>
+                <li><a href="https://www.studyflow-official.com/careers" target="_blank" style="color: var(--secondary-color);">انضم لفريقنا (رابط خارجي)</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- footer-->
+    <footer class="footer">
+        <div class="container">
+            <span id="current-datetime"></span>
+        </div>
+    </footer>
+
+    <script>
+//function to show date and time
+        function updateDateTime() {
+            const now = new Date();
+            const dateOptions = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            const timeOptions = { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true };
+
+            const dateString = now.toLocaleDateString('ar-SA', dateOptions);
+            const timeString = now.toLocaleTimeString('ar-SA', timeOptions);
+
+            const datetimeElement = document.getElementById('current-datetime');
+            if (datetimeElement) {
+                datetimeElement.textContent = `التاريخ والوقت الحالي: ${dateString}، الساعة: ${timeString}`;
+            }
+        }
+
+        setInterval(updateDateTime, 1000);
+        document.addEventListener('DOMContentLoaded', updateDateTime);
+    </script>
+</body>
+</html>
